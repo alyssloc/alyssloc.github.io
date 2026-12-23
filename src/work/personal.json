@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Aquaticdle",
+    "url": "https://aquaticdle.com/",
+    "githubUrl": "https://github.com/alyssloc/aquaticdle",
+    "description": "A daily Wordle-inspired guessing game for aquatic, semiaquatic, and marine mammals (currently excluding the semi-aquatic members of the sub-family sigmodontinae and the families muridae, and thryonomyidae). Players have six tries to guess the mystery animal using revealed clues, family hints, and range info."
+  },
+  {
+    "title": "Pokemon Team Defensive Profile Calculator",
+    "url": "https://www.pokemonteamdefensivecalculator.com/",
+    "githubUrl": "https://github.com/alyssloc/team-defensive-profile-calculator/",
+    "description": "This project evaluates a team of up to six Pokémon and calculates their combined defensive coverage against every type in the game. Helpful in determining your team's defensive holes, especially for nuzlocking. Built with decoupled frontend and backend services containerized with Docker, provisioned via Terraform, and deployed to Google Cloud Run."
+  }
+]
